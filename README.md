@@ -6,7 +6,7 @@ Meanwhile, if the title is installed to the console's Hard Disk, rthe game often
 stage music after the shot select, boss music, the stage-clear jingle, music after unpausing. 
 After a long pause, the music can also drop out for about 2 seconds a moment after you resume.
 
-The patch is for **RGH/JTAG consoles** running the game from extracted files (a `default.xex` and a `media` folder).
+The patch is for **RGH/JTAG/softmod consoles** running the game from extracted files (a `default.xex` and a `media` folder).
 Only you can make the patched files, from your own copy of the game: this repository contains no game data.
 
 ## What changes in game
