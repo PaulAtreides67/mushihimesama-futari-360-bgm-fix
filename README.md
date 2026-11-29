@@ -1,9 +1,10 @@
 # Mushihimesama Futari (Xbox 360) – BGM timing fix
 
-A patch for the Xbox 360 version of **Mushihimesama Futari** that makes the music start on time, the way the arcade
-does. The stock 360 game often starts each track late: stage music after the shot select, boss music, the stage-clear
-jingle, music after unpausing. After a long pause, the music can also drop out for about 2 seconds a moment after you
-resume.
+A patch for the Xbox 360 version of **Mushihimesama Futari** that makes the music start on time.
+A disc copy of the game would play music on time, but introduce micro-stutters in game to allow the music stream to catch up.
+Meanwhile, if the title is installed to the console's Hard Disk, rthe game often starts each track late: the introduction music,
+stage music after the shot select, boss music, the stage-clear jingle, music after unpausing. 
+After a long pause, the music can also drop out for about 2 seconds a moment after you resume.
 
 The patch is for **RGH/JTAG consoles** running the game from extracted files (a `default.xex` and a `media` folder).
 Only you can make the patched files, from your own copy of the game: this repository contains no game data.
