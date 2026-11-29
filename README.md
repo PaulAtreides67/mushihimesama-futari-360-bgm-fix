@@ -18,11 +18,10 @@ Only you can make the patched files, from your own copy of the game: this reposi
 | After a pause of a minute or more, the music stalls for 1–2 s a moment after you resume | No stall |
 | — | No other change: gameplay, sound effects, voices and menus are untouched |
 
-All characters (Palm, Reco, Kiniro, Hirow), both the "normal" and "abnormal" game modules, and
-Black Label from the DLC are covered. The DLC itself needs no patch (it holds only graphics and data, no code
-or sound).
+All modes, including DLC, are covered. 
+The DLC itself needs no patch (it holds only graphics and data, no code or sound).
 
-Tested on real hardware (RGH, internal HDD) over many test builds, both on a stock copy and on a copy with
+Tested on real hardware (RGH, internal HDD) over about a dozen test builds, both on a stock copy and on a copy with
 epozzobon's training mod.
 
 ## Why the music was late (and what the patch does)
